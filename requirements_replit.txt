@@ -1,0 +1,45 @@
+# Requirements for Replit deployment
+# نیازمندی‌های پروژه برای Replit
+
+# Core web framework
+aiohttp==3.9.1
+asyncio-throttle==1.0.2
+
+# Data analysis and calculation
+pandas==2.1.4
+numpy==1.24.3
+
+# GUI framework (for web interface)
+flask==3.0.0
+flask-socketio==5.3.6
+
+# HTTP requests
+requests==2.31.0
+
+# Cryptographic functions
+cryptography==41.0.8
+
+# Environment management
+python-dotenv==1.0.0
+
+# Logging
+colorlog==6.8.0
+
+# Math and statistics
+scipy==1.11.4
+
+# Date and time handling
+python-dateutil==2.8.2
+
+# JSON handling
+ujson==5.8.0
+
+# WebSocket support
+websockets==12.0
+
+# Type hints support
+typing-extensions==4.8.0
+
+# Additional utilities
+six==1.16.0
+urllib3==2.1.0
